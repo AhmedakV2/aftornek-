@@ -1,0 +1,26 @@
+namespace Home;
+import Home.Login;
+
+public main Select : scenario {
+
+    Elements {
+        element selectOgesi = By.role(Role.Link, "Select");
+        element programmingLanguageSingleSel = By.role(Role.Combobox, "Programming Language (single-select)");
+        element cityContainsNonBreaking = By.role(Role.Combobox, "City (contains non-breaking spaces)");
+        element productVersionSelectBy = By.role(Role.Combobox, "Product Version (select by value)");
+        element colorsMultiSelectHold = By.label("Colors (multi-select, hold Ctrl/Cmd to select multiple)");
+        element fruitsMultiSelectSome = By.label("Fruits (multi-select, some pre-selected)");
+        element home = By.role(Role.Link, "Home");
+    }
+
+    public steps execute() {
+        Login.execute();
+        click(selectOgesi);
+        select(programmingLanguageSingleSel, "Rust");
+        select(cityContainsNonBreaking, "Las Vegas");
+        select(productVersionSelectBy, "Release 2.0");
+        select(colorsMultiSelectHold, "Green");
+        select(fruitsMultiSelectSome, "Banana");
+        click(home);
+    }
+}
