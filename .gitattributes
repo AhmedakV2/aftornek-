@@ -1,0 +1,6 @@
+*.aft text eol=lf
+*.env text eol=lf
+*.properties text eol=lf
+*.png binary
+*.pdf binary
+*.xlsx binary

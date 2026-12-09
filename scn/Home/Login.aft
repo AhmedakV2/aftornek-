@@ -1,0 +1,24 @@
+namespace Home;
+
+public main Login : scenario {
+
+    private string userName = "aftornek";
+    private string field = "pwd";
+
+    Elements {
+        element sampleApp = By.role(Role.Link, "Sample App");
+        element userNameAlani = By.role(Role.Textbox, "User Name");
+        element fieldAlani = By.role(Role.Textbox, "********");
+        element logIn = By.role(Role.Button, "Log In");
+        element home = By.role(Role.Link, "Home");
+    }
+
+    public steps execute() {
+        browser.open("/");
+        click(sampleApp);a
+        fill(userNameAlani, userName);
+        fill(fieldAlani, field);
+        click(logIn);
+        click(home);
+    }
+}

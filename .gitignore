@@ -1,0 +1,6 @@
+project.local.properties
+project.local.legacy.properties
+project.legacy.properties
+*.local.env
+*.secret.env
+/resources/screenshots/
