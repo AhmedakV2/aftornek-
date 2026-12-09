@@ -15,7 +15,7 @@ public main Login : scenario {
 
     public steps execute() {
         browser.open("/");
-        click(sampleApp);a
+        click(sampleApp);
         fill(userNameAlani, userName);
         fill(fieldAlani, field);
         click(logIn);
